@@ -1,4 +1,4 @@
-public class exo1 {
+public class fusionListesChaineesTriees {
     static class ListNode {
         int val;
         ListNode next;
@@ -37,3 +37,6 @@ public class exo1 {
 
         return dummy.next;
     }}
+
+// complexite temporelle: O(m+n)
+// Complexite spatiale: O(1)
