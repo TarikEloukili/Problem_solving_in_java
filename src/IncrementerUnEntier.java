@@ -18,3 +18,6 @@ public class IncrementerUnEntier {
         return A;
     }
 }
+
+// complexite temporelle: O(m+n)
+// Complexite spatiale: O(1)
